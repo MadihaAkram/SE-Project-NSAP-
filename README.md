@@ -56,6 +56,7 @@ The project is planned to use modern web development technologies and supporting
 | Visual Studio Code | Development environment |
 | Git | Version control |
 | GitHub | Source code management and collaboration |
+| Draw.io| Use case diagram |
 
 ## Development Scope and Plan
 
