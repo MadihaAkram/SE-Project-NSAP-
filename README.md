@@ -6,65 +6,130 @@
 
 NSAP (NAMAL Student Assistance Provider) is a proposed web-based system designed to improve and streamline the operations of the Student Support Office (SSO) at Namal University. The system aims to provide a centralized platform for managing student records, personal information, academic details, supporting documents, and student assistance applications.
 
-Currently, managing student information and assistance-related processes can involve multiple manual steps. NSAP aims to organize these processes through a structured digital platform, making student information easier to access, manage, verify, and maintain. It will provide separate portals for students and SSO staff according to their roles and responsibilities.
+Currently, managing student information and assistance-related processes can involve multiple manual steps. NSAP aims to organize these processes through a structured digital platform, making student information easier to access, manage, verify, and maintain. It provides separate interfaces for students and SSO staff according to their roles and responsibilities.
 
 ## Project Objectives
 
-The primary objective of NSAP is to develop an organized and accessible student assistance platform that simplifies communication between students and the Student Support Office. The system aims to reduce manual record management, improve document handling, provide an efficient application submission and review process, and support the generation of student-related reports. It will also help the SSO maintain accurate and well-organized student records.
+The primary objective of NSAP is to develop an organized and accessible student assistance platform that simplifies student-support processes. The system aims to:
+
+- Reduce manual student record management.
+- Improve document submission and verification.
+- Provide an organized application submission and review process.
+- Allow students to track their requests and application statuses.
+- Support Bonafide Certificate request and management.
+- Improve communication through announcements and in-system notifications.
+- Support the generation of student-related reports.
 
 ## Key Features and Functionalities
 
 ### Student Portal
 
-The Student Portal will allow students to access their accounts using their university email and password. Students will be able to view and update their personal information, including contact details and family information, and manage their academic and residential details where permitted. They will also be able to upload and view required documents such as Matric results, FSc results, CNIC/B-Form, and domicile.
+The Student Portal will allow students to:
 
-Students will be able to submit applications for corrections in their information, missing documents, and other assistance-related matters. They will also be able to track the status of their submitted applications. For Bonafide Certificates, students will be able to submit applications and download their approved certificates once they are uploaded by the SSO staff.
+- Log in using their university account credentials.
+- View and manage their personal and academic profile information.
+- Submit required documents.
+- View document submission and verification statuses.
+- Submit requests for changes in their approved profile information.
+- Apply for Bonafide Certificates.
+- Track submitted requests and their statuses.
+- View announcements and in-system notifications.
+- View and download approved Bonafide Certificates uploaded by SSO staff.
 
 ### SSO Staff Portal
 
-The SSO Staff Portal will provide authorized staff members with access to a dashboard for managing student records and assistance-related activities. Staff will be able to view student profiles, search records using student names or registration numbers, and filter records according to department and academic year.
+The SSO Staff Portal will provide authorized staff members with access to a dashboard for managing student records and assistance-related activities. Staff will be able to:
 
-The portal will also support document verification, application review, and approval or rejection of submitted requests. Staff will be able to request missing documents, send notifications, and communicate with individual students or groups of students through email-related features.
+- View and manage student records.
+- Search records using student names or registration numbers.
+- Filter records by department and academic year.
+- Review student profiles and submitted documents.
+- Approve or reject profile change requests.
+- Review and process Bonafide Certificate requests.
+- Upload approved Bonafide Certificates.
+- Publish announcements.
+- Manage in-system notifications.
+- Generate student-related reports.
 
 ### Student Record Management
 
-The system will organize student information according to academic departments, years, and semesters. This will help SSO staff access relevant student records more efficiently. The dashboard will also display important statistics, including the total number of registered students and submitted applications.
+The system will organize student information using university-approved identifiers and categories, including registration number, department, and academic year. This will help SSO staff access and manage relevant student records more efficiently.
+
+### Document Management
+
+Students will be able to submit required supporting documents through the Student Portal. SSO staff will review submitted documents, update their verification status, and notify students when information or documents require correction.
 
 ### Bonafide Certificate Management
 
-NSAP will provide a dedicated process for Bonafide Certificate applications. Students will submit their requests through the Student Portal, while SSO staff will review and approve applications. After preparing the certificates, staff will upload them to the system so that students can download and print their approved certificates. The system will also maintain year-wise records of Bonafide Certificates.
+NSAP will provide a dedicated process for Bonafide Certificate applications. Students will submit their requests through the Student Portal, while SSO staff will review and approve or reject applications. After preparing the certificates, staff will upload them to the system so that students can access and download their approved certificates.
 
-### Reports and Data Export
+### Profile Change Requests
 
-The system will support the generation of student-related reports and the export of selected records in Excel and PDF formats. Authorized staff will be able to apply relevant filters, such as department, academic year, semester, and application status, before generating reports. This functionality will also support controlled sharing of relevant student information with authorized university departments.
+Students will submit requests when changes are required in their approved profile information. SSO staff will review these requests and approve or reject them. Approved changes will be reflected in the student record.
 
-### Security and Access Control
+### Announcements and Notifications
 
-NSAP will provide separate access for students and SSO staff according to their roles. Student information and documents will be accessible only to authorized users. The system is intended to maintain the confidentiality and security of student records.
+The system will provide centralized announcements and in-system notifications to keep students informed about important updates, document verification results, and request decisions.
+
+### Reports and Records
+
+The SSO Staff Portal will support the generation of student-related and Bonafide Certificate reports. Staff will be able to use relevant filters, including date range, department, and academic year, to access the required records.
 
 ## Technologies and Tools
 
-The project is planned to use modern web development technologies and supporting tools to design and develop the system.
+The project uses the following technologies and tools in its design and planned development:
 
 | Technology / Tool | Purpose |
 |---|---|
 | HTML5 | Structuring web pages |
 | CSS3 | Styling and layout |
 | JavaScript | Frontend functionality |
+| Node.js | Backend development |
+| Express.js | Backend application framework |
+| MySQL | Database management |
 | Bootstrap | Responsive interface design |
-| Figma | UI/UX design and prototyping |
+| Figma | UI/UX design and interactive prototyping |
 | Visual Studio Code | Development environment |
 | Git | Version control |
-| GitHub | Source code management and collaboration |
-| Draw.io| Use case diagram |
+| GitHub | Project repository and collaboration |
+| Draw.io | System design diagrams |
 
-## Development Scope and Plan
+## Current Project Status
 
-The development of NSAP is planned in two major phases. The first phase focuses on frontend development, including interface design, page layouts, navigation, dashboards, and user interactions. During this phase, the main goal is to develop a functional frontend prototype for both students and SSO staff.
+The frontend development of NSAP has been completed. The project currently includes the designed and developed interfaces for the Student and SSO Staff portals. Backend and database implementation are yet to be carried out.
 
-The second phase will focus on backend development and database integration. It will include implementing authentication, storing and managing student records, processing uploaded documents, handling applications, and integrating notification and reporting functionalities. This phased approach will allow the project to progress from interface development to a more complete and integrated system.
+## Milestone 3 – System Design and Prototyping
 
-**Current Development Phase:** Frontend Development
+During Milestone 3, the system design and interface prototypes were developed according to the approved Software Requirements Specification (SRS).
+
+The milestone deliverables include:
+
+### System Design Diagrams
+
+- System Architecture Diagram 
+- Use Case Diagram
+- Data Flow Diagrams (DFD Level 0, Level 1, and Level 2)
+- Sequence Diagrams
+- Activity Diagrams (https://www.figma.com/board/8x9A83oUplYBHgpEemM6KI/NSAP-Activity-Diagrams?node-id=0-1&t=peDcrOcTkTOYiyyJ-1)
+- Class Diagram
+- Component Diagram
+
+### Paper Prototype
+
+Paper-based interface prototypes were prepared to illustrate the main screens and workflows of the Student Portal and SSO Staff Portal.
+
+### Interactive Figma Prototype
+
+An interactive Figma prototype was developed to demonstrate the main interfaces, navigation, and user workflows of both portals.
+
+**Figma Prototype:**  
+[Open NSAP Interactive Prototype](https://www.figma.com/proto/0GvZpqlNzIYAWtF31daP7D/NSAP-%E2%80%94-Student-Support-Office-System?node-id=116-2&p=f&t=emspqBvPKDSEA0fX-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=116%3A2)
+
+### RP Meetings
+
+Requirement Provider meetings were conducted during the milestone to discuss the system interfaces, requirements, and prototypes.
+
+Meeting minutes and related evidence are maintained in the repository.
 
 ## Project Team
 
@@ -79,7 +144,7 @@ NSAP is being developed as a collaborative university project by the following t
 
 ## Future Enhancements
 
-Future development may include complete backend integration, database connectivity, secure authentication, automated email notifications, improved reporting facilities, and additional features to further support student assistance operations at Namal University.
+Future development will focus on backend implementation, database integration, secure authentication, actual document processing, request management, in-system notification functionality, and reporting features. These enhancements will help transform the current design into a complete web-based student support and assistance management system.
 
 ---
 
