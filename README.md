@@ -110,7 +110,7 @@ The milestone deliverables include:
 - Use Case Diagram
 - Data Flow Diagrams (DFD Level 0, Level 1, and Level 2)
 - Sequence Diagrams
-- Activity Diagrams (https://www.figma.com/board/8x9A83oUplYBHgpEemM6KI/NSAP-Activity-Diagrams?node-id=0-1&t=peDcrOcTkTOYiyyJ-1)
+- Activity Diagrams 
 - Class Diagram
 - Component Diagram
 
