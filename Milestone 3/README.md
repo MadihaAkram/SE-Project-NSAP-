@@ -36,15 +36,6 @@ Contains the records of the Requirement Prioritization meetings, including meeti
 ### 4. Design Report
 Contains the final Milestone 3 design report, covering system requirements, design assumptions and constraints, key design decisions, diagrams, prototypes, and meeting documentation.
 
-## Milestone 3 Deliverables
-
-The following deliverables were prepared:
-
-- System design diagrams
-- Paper prototypes
-- Interactive Figma prototype
-- RP meeting minutes and feedback evidence
-- Final design report
 
 ## Project Information
 
